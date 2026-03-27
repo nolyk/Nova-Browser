@@ -1,0 +1,17 @@
+.context-menu {
+  min-width: 200px;
+  max-width: 320px;
+  z-index: var(--z-context-menu);
+}
+
+.context-menu .dropdown-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.context-menu-shortcut {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Preview</title>
+    <style>
+        body { font-family: -apple-system, system-ui, sans-serif; padding: 20px; background: #f5f5f5; color: #333; }
+        h1 { margin-bottom: 20px; }
+        .category { margin-bottom: 40px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .category h2 { margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 20px; }
+        .icon-card { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px; border: 1px solid #eee; border-radius: 4px; transition: all 0.2s; }
+        .icon-card:hover { border-color: #2196F3; background: #f0f7ff; transform: translateY(-2px); }
+        .icon-card img { margin-bottom: 10px; max-width: 32px; max-height: 32px; }
+        .icon-card span { font-size: 11px; text-align: center; color: #666; word-break: break-word; }
+        .stats { margin-top: 40px; color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <h1>Generated Icons Preview</h1>
+    <div id="content"></div>
+    <div class="stats" id="stats"></div>
+
+    <script>
+        const structure = {
+            "sidebar": ["sidebar-toggle.svg", "sidebar-collapse.svg", "sidebar-expand.svg", "sidebar-notes.svg", "sidebar-calculator.svg", "sidebar-translator.svg", "sidebar-read-later.svg", "sidebar-web-panel.svg", "sidebar-add-panel.svg", "sidebar-chat.svg", "sidebar-settings.svg"],
+            "adblocker": ["shield-ad.svg", "shield-on.svg", "shield-off.svg", "shield-counter.svg", "filter-list.svg", "tracker-block.svg", "crypto-miner-block.svg", "cookie-block.svg", "whitelist-add.svg", "whitelist-remove.svg", "stats-graph.svg", "bandwidth-save.svg"],
+            "ai": ["ai-sparkle.svg", "ai-chat.svg", "ai-summarize.svg", "ai-explain.svg", "ai-keypoints.svg", "ai-translate.svg", "ai-ask.svg", "ai-thinking.svg", "ai-copy.svg", "ai-send.svg", "ai-clear.svg", "ai-settings.svg"],
+            "screenshot": ["screenshot-camera.svg", "screenshot-fullpage.svg", "screenshot-visible.svg", "screenshot-area.svg", "screenshot-element.svg", "tool-arrow.svg", "tool-rectangle.svg", "tool-circle.svg", "tool-pencil.svg", "tool-text.svg", "tool-blur.svg", "tool-highlight.svg", "tool-crop.svg", "tool-color.svg", "tool-line-width.svg", "tool-undo.svg", "tool-redo.svg", "save-clipboard.svg", "save-file.svg", "screenshot-close.svg"],
+            "vertical-tabs": ["vertical-tabs.svg", "horizontal-tabs.svg", "tabs-toggle.svg", "tree-collapse.svg", "tree-expand.svg", "tree-branch.svg", "tabs-search.svg", "tab-count.svg", "auto-group.svg"],
+            "split-view": ["split-horizontal.svg", "split-vertical.svg", "split-grid.svg", "split-close.svg", "split-swap.svg", "split-maximize.svg", "split-sync-scroll.svg", "split-ratio.svg", "open-in-split.svg"],
+            "workspaces": ["workspace-switcher.svg", "workspace-add.svg", "workspace-personal.svg", "workspace-work.svg", "workspace-study.svg", "workspace-edit.svg", "workspace-delete.svg", "workspace-reorder.svg", "workspace-isolated.svg", "workspace-color.svg"],
+            "workspaces/dots": ["dot-blue.svg", "dot-green.svg", "dot-purple.svg", "dot-red.svg", "dot-orange.svg", "dot-yellow.svg", "dot-pink.svg", "dot-teal.svg", "dot-gray.svg"],
+            "vpn": ["vpn-shield.svg", "vpn-connected.svg", "vpn-disconnected.svg", "vpn-connecting.svg", "vpn-error.svg", "vpn-location.svg", "vpn-speed.svg", "vpn-data.svg", "vpn-kill-switch.svg", "vpn-dns.svg"],
+            "vpn/flags": ["flag-us.png", "flag-uk.png", "flag-de.png", "flag-nl.png", "flag-jp.png", "flag-sg.png", "flag-auto.png"],
+            "sleeping-tabs": ["tab-sleeping.svg", "tab-zzz.svg", "tab-wake.svg", "tab-never-sleep.svg", "sleep-timer.svg", "sleep-stats.svg", "memory-saved.svg", "sleep-whitelist.svg"],
+            "general": ["feature-new.svg", "toggle-on.svg", "toggle-off.svg", "drag-handle.svg", "resize-handle.svg", "connection-good.svg", "connection-medium.svg", "connection-bad.svg", "emoji-picker.svg", "keyboard-shortcut.svg", "rocket.svg", "palette.svg", "puzzle-piece.svg", "globe-with-lock.svg", "megaphone.svg", "pin.svg", "unpin.svg"]
+        };
+
+        const content = document.getElementById('content');
+        let total = 0;
+
+        for (const [category, icons] of Object.entries(structure)) {
+            const categoryDiv = document.createElement('div');
+            categoryDiv.className = 'category';
+            categoryDiv.innerHTML = `<h2>${category} (${icons.length})</h2>`;
+            
+            const grid = document.createElement('div');
+            grid.className = 'grid';
+            
+            icons.forEach(icon => {
+                const card = document.createElement('div');
+                card.className = 'icon-card';
+                card.innerHTML = `<img src="${category}/${icon}" alt="${icon}"><span>${icon}</span>`;
+                grid.appendChild(card);
+                total++;
+            });
+            
+            categoryDiv.appendChild(grid);
+            content.appendChild(categoryDiv);
+        }
+
+        document.getElementById('stats').innerText = `Total generated icons: ${total}`;
+    </script>
+</body>
+</html>

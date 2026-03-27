@@ -1,0 +1,158 @@
+.shield-btn {
+  position: relative;
+}
+
+.shield-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--accent-color);
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.shield-popup {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  width: 320px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  z-index: 200;
+  overflow: hidden;
+}
+
+.shield-popup-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.shield-popup-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.shield-popup-icon--on {
+  background: rgba(52, 168, 83, 0.1);
+  color: #34a853;
+}
+
+.shield-popup-icon--off {
+  background: rgba(234, 67, 53, 0.1);
+  color: #ea4335;
+}
+
+.shield-popup-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.shield-popup-info {
+  flex: 1;
+}
+
+.shield-popup-title {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.shield-popup-subtitle {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.shield-toggle {
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.shield-toggle--on { background: #34a853; }
+.shield-toggle--off { background: var(--bg-tertiary); }
+
+.shield-toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: left 0.2s;
+}
+
+.shield-toggle--on::after { left: 22px; }
+.shield-toggle--off::after { left: 2px; }
+
+.shield-popup-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border-color);
+}
+
+.shield-stat {
+  padding: 12px 16px;
+  background: var(--bg-primary);
+  text-align: center;
+}
+
+.shield-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.shield-stat-label {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.shield-popup-footer {
+  padding: 8px;
+  border-top: 1px solid var(--border-color);
+}
+
+.shield-popup-link {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  color: var(--text-link);
+  font-size: var(--font-size-sm);
+  text-align: center;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.shield-popup-link:hover {
+  background: var(--bg-hover);
+}

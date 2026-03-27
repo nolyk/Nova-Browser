@@ -1,0 +1,190 @@
+.split-view {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.split-view--vertical {
+  flex-direction: row;
+}
+
+.split-view--horizontal {
+  flex-direction: column;
+}
+
+.split-view--grid {
+  flex-wrap: wrap;
+}
+
+.split-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.split-panel--active {
+  box-shadow: inset 0 0 0 2px var(--accent-color);
+  border-radius: 2px;
+}
+
+.split-panel-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 2px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+  min-height: 28px;
+}
+
+.split-panel-nav-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.split-panel-nav-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.split-panel-nav-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.split-panel-url {
+  flex: 1;
+  padding: 2px 6px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+  font-size: 11px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.split-panel-close {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.split-panel-close:hover {
+  background: rgba(234,67,53,0.1);
+  color: #ea4335;
+}
+
+.split-panel-webview {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.split-panel-loading {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent-color);
+  animation: split-load 1.5s ease-in-out infinite;
+}
+
+@keyframes split-load {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Divider */
+.split-divider {
+  flex-shrink: 0;
+  background: var(--border-color);
+  position: relative;
+  z-index: 5;
+}
+
+.split-divider--vertical {
+  width: 4px;
+  cursor: col-resize;
+}
+
+.split-divider--horizontal {
+  height: 4px;
+  cursor: row-resize;
+}
+
+.split-divider:hover,
+.split-divider--active {
+  background: var(--accent-color);
+}
+
+/* Split view toolbar controls */
+.split-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 4px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-tertiary);
+  flex-shrink: 0;
+}
+
+.split-control-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.split-control-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.split-control-btn--active {
+  background: var(--bg-selected);
+  color: var(--accent-color);
+}
+
+.split-control-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.split-controls-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border-color);
+  margin: 0 2px;
+}

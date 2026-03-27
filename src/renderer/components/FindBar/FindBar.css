@@ -1,0 +1,64 @@
+.find-bar {
+  position: absolute;
+  top: 0;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 8px;
+  background: var(--bg-dropdown);
+  border: 1px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 50;
+}
+
+.find-bar-input-group {
+  display: flex;
+  align-items: center;
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0 8px;
+}
+
+.find-bar-input {
+  width: 200px;
+  border: none;
+  background: transparent;
+  font-size: var(--font-size-sm);
+  padding: 4px 0;
+  outline: none;
+  color: var(--text-primary);
+}
+
+.find-bar-count {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  padding-left: 8px;
+}
+
+.find-bar-separator {
+  width: 1px;
+  height: 20px;
+  background: var(--border-color);
+  margin: 0 4px;
+}
+
+.find-bar-option {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.find-bar-option input {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--accent-color);
+}

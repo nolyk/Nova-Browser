@@ -1,0 +1,22 @@
+/* Light Theme - Applied via [data-theme="light"] in global.css */
+/* This file can be imported for light-theme-specific overrides */
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="light"] .titlebar {
+  background: #e8eaed;
+}
+
+[data-theme="light"] .tabbar {
+  background: #dee1e6;
+}
+
+[data-theme="light"] .tab-active {
+  background: #ffffff;
+}
+
+[data-theme="light"] .newtab-page {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}

@@ -1,0 +1,54 @@
+appId: com.novabrowser.app
+productName: NovaBrowser
+copyright: Copyright © 2024 nolyk
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - package.json
+
+extraResources:
+  - from: dist/assets
+    to: assets
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: build/icon.png
+  artifactName: ${productName}-${version}-Setup.${ext}
+  sign: scripts/fake-sign.js
+  signingHashAlgorithms: []
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: NovaBrowser
+
+mac:
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+  icon: build/icon.icns
+  category: public.app-category.productivity
+  artifactName: ${productName}-${version}.${ext}
+
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+    - target: deb
+      arch: [x64]
+  icon: build/icon.png
+  category: Network
+  artifactName: ${productName}-${version}.${ext}
+
+publish:
+  provider: github
+  owner: nolyk
+  repo: Nova-Browser

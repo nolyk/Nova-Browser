@@ -1,0 +1,56 @@
+.clear-data-types {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.clear-data-types .checkbox-label {
+  align-items: flex-start;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+
+.clear-data-types .checkbox-label:hover {
+  background: var(--bg-hover);
+}
+
+.clear-data-types .checkbox-label input {
+  margin-top: 2px;
+}
+
+.clear-data-desc {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.permission-dialog-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.permission-dialog-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-color);
+}
+
+.permission-dialog-site {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.permission-dialog-desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}

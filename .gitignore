@@ -1,0 +1,13 @@
+Icon-Generator-Suite/
+.local/
+attached_assets/
+node_modules/
+dist/
+release/
+out/
+build/
+.webpack/
+.cache/
+*.log
+*.tmp
+*.temp

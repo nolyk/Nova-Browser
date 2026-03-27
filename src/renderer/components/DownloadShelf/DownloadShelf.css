@@ -1,0 +1,84 @@
+.download-shelf {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  background: var(--bg-toolbar);
+  border-top: 1px solid var(--border-color);
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.download-shelf-items {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  overflow-x: auto;
+}
+
+.download-shelf-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  min-width: 200px;
+  max-width: 280px;
+  flex-shrink: 0;
+}
+
+.download-shelf-item.dangerous {
+  border: 1px solid var(--warning-color);
+}
+
+.download-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.download-item-filename {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-item-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.download-item-stats {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+}
+
+.download-item-status {
+  font-size: var(--font-size-xs);
+}
+
+.download-item-status.completed { color: var(--success-color); }
+.download-item-status.cancelled { color: var(--text-tertiary); }
+.download-item-status.paused { color: var(--warning-color); }
+.download-item-status.failed { color: var(--error-color); }
+
+.download-item-warning {
+  font-size: var(--font-size-xs);
+  color: var(--warning-color);
+}
+
+.download-item-actions {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.download-shelf-close {
+  flex-shrink: 0;
+}

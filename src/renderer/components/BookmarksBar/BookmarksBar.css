@@ -1,0 +1,57 @@
+.bookmarks-bar {
+  height: var(--bookmarksbar-height);
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border-color);
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-shrink: 0;
+  gap: 2px;
+}
+
+.bookmarks-bar::-webkit-scrollbar {
+  height: 0;
+}
+
+.bookmarks-bar-empty {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+.bookmarks-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  max-width: 180px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  transition: background var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.bookmarks-bar-item:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.bookmark-favicon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.bookmark-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

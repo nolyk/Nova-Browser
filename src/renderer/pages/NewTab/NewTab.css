@@ -1,0 +1,161 @@
+.newtab-page {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 10vh;
+  background: var(--bg-primary);
+  overflow-y: auto;
+}
+
+.newtab-content {
+  width: 100%;
+  max-width: 620px;
+  padding: 0 20px 40px;
+}
+
+.newtab-greeting {
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.newtab-search {
+  margin-bottom: 32px;
+}
+
+.newtab-search-wrapper {
+  display: flex;
+  align-items: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  padding: 0 16px;
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.newtab-search-wrapper:focus-within {
+  border-color: var(--border-color-strong);
+}
+
+.newtab-search-icon {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.newtab-search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: var(--font-size-lg);
+  padding: 12px;
+  outline: none;
+  color: var(--text-primary);
+}
+
+.newtab-search-input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.newtab-section {
+  margin-bottom: 24px;
+}
+
+.newtab-section-title {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.newtab-sites-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.newtab-site-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.newtab-site-card:hover {
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.newtab-site-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.newtab-site-icon img {
+  border-radius: var(--radius-sm);
+}
+
+.newtab-site-title {
+  font-size: var(--font-size-xs);
+  color: var(--text-primary);
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.newtab-bookmarks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.newtab-bookmark-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  transition: background var(--transition-fast);
+  text-align: left;
+  width: 100%;
+}
+
+.newtab-bookmark-item:hover {
+  background: var(--bg-hover);
+}
+
+.newtab-bookmark-item img {
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.newtab-bookmark-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

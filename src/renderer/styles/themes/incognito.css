@@ -1,0 +1,30 @@
+/* Incognito Theme - Applied via [data-theme="incognito"] in global.css */
+
+[data-theme="incognito"] {
+  color-scheme: dark;
+}
+
+[data-theme="incognito"] .titlebar {
+  background: #1a1a2e;
+}
+
+[data-theme="incognito"] .tabbar {
+  background: #1a1a2e;
+}
+
+[data-theme="incognito"] .tab-active {
+  background: #0f3460;
+}
+
+[data-theme="incognito"] .newtab-page {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+}
+
+[data-theme="incognito"] .toolbar {
+  background: #16213e;
+}
+
+[data-theme="incognito"] .incognito-indicator {
+  background: rgba(187, 134, 252, 0.15);
+  border-color: rgba(187, 134, 252, 0.2);
+}

@@ -1,0 +1,215 @@
+.screenshot-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10000;
+  background: rgba(0,0,0,0.3);
+  cursor: crosshair;
+}
+
+.screenshot-mode-picker {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10001;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.2);
+  padding: 16px;
+  display: flex;
+  gap: 8px;
+}
+
+.screenshot-mode-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.15s;
+  min-width: 100px;
+}
+
+.screenshot-mode-btn:hover {
+  border-color: var(--accent-color);
+  background: var(--bg-selected);
+}
+
+.screenshot-mode-btn svg {
+  width: 32px;
+  height: 32px;
+  color: var(--accent-color);
+}
+
+.screenshot-mode-label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Selection rectangle */
+.screenshot-selection {
+  position: fixed;
+  border: 2px solid var(--accent-color);
+  background: transparent;
+  z-index: 10002;
+  pointer-events: none;
+}
+
+.screenshot-selection-size {
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.75);
+  color: white;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Editor */
+.screenshot-editor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10000;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.screenshot-editor-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  gap: 4px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+}
+
+.screenshot-tool-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s;
+}
+
+.screenshot-tool-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.screenshot-tool-btn--active {
+  background: var(--bg-selected);
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.screenshot-tool-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.screenshot-toolbar-sep {
+  width: 1px;
+  height: 24px;
+  background: var(--border-color);
+  margin: 0 4px;
+}
+
+.screenshot-color-picker {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+  padding: 0;
+}
+
+.screenshot-line-width {
+  width: 60px;
+  height: 4px;
+  accent-color: var(--accent-color);
+}
+
+.screenshot-editor-canvas-container {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a1a;
+  min-height: 0;
+}
+
+.screenshot-editor-canvas {
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.screenshot-editor-actions {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+}
+
+.screenshot-editor-actions-spacer { flex: 1; }
+
+.screenshot-action-btn {
+  padding: 8px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.screenshot-action-btn--primary {
+  background: var(--accent-color);
+  color: white;
+  border-color: var(--accent-color);
+}
+
+.screenshot-action-btn--primary:hover { opacity: 0.9; }
+
+.screenshot-action-btn--secondary {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.screenshot-action-btn--secondary:hover { background: var(--bg-hover); }
+
+.screenshot-action-btn--danger {
+  background: transparent;
+  color: var(--text-error, #ea4335);
+  border-color: transparent;
+}
+
+.screenshot-action-btn--danger:hover { background: rgba(234,67,53,0.1); }

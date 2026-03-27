@@ -1,0 +1,7 @@
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 4px;
+  flex-shrink: 0;
+}

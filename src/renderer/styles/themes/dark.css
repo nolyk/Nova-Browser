@@ -1,0 +1,21 @@
+/* Dark Theme - Applied via [data-theme="dark"] in global.css */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-theme="dark"] .titlebar {
+  background: #202124;
+}
+
+[data-theme="dark"] .tabbar {
+  background: #202124;
+}
+
+[data-theme="dark"] .tab-active {
+  background: #35363a;
+}
+
+[data-theme="dark"] .newtab-page {
+  background: linear-gradient(180deg, #202124 0%, #292a2d 100%);
+}
